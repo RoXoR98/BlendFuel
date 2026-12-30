@@ -17,11 +17,9 @@ Enter your budget in rupees, pick **E0**, **E10**, **E20**, or a custom percenta
 
 ## Screenshots
 
-No real device screenshots have been captured yet. Once tested on a physical Android phone, real captures will be placed in [`images/`](images/README.md).
-
 | Blend | Stations | History | Profile |
-| :---: | :---: | :---: | :---: |
-| *Pending capture* | *Pending capture* | *Pending capture* | *Pending capture* |
+|---|---|---|---|
+| <img src="images/blend.jpg" width="200"> | <img src="images/stations.jpg" width="200"> | <img src="images/history.jpg" width="200"> | <img src="images/profile.jpg" width="200"> |
 
 ## Features
 
