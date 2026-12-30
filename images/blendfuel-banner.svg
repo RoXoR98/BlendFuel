@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-label="BlendFuel banner">
+  <rect width="840" height="180" rx="20" fill="#0E1014" stroke="#282D38" stroke-width="2"/>
+  <g transform="translate(260, 42)">
+    <path d="M48 8 C48 8 18 44 18 66 C18 82.6 31.4 96 48 96 C64.6 96 78 82.6 78 66 C78 44 48 8 48 8 Z"
+          fill="none" stroke="#2563EB" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 66 L66 66" stroke="#F3F4F6" stroke-width="5" stroke-linecap="round"/>
+    <path d="M36 78 L60 78" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round"/>
+    <text x="104" y="56" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="600" fill="#F3F4F6" letter-spacing="-1">BlendFuel</text>
+    <text x="105" y="84" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="400" fill="#9BA1AE">Exact E0 / E10 / E20 mix at the pump</text>
+  </g>
+</svg>
